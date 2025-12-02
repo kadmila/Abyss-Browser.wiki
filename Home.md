@@ -2,6 +2,6 @@ Abyss Browser
 
 # Development References
 
-[abyssnet.dll](abyss core)
+[abyssnet.dll](abyss-core)
 
 # Application References
