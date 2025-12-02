@@ -1,5 +1,3 @@
-# abyss-core
-
 Core network module of abyss browser. Operates a QUIC host and provide interfaces for low-level communication. Provides abyss world neighbor discovery.
 
 ## DLL Interface
