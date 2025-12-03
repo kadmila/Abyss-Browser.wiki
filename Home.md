@@ -1,5 +1,5 @@
 1. [What is Abyss?](#What-is-Abyss?)
-2. [What is Abyss?](#What-is-Abyss?)
+2. [References](#References)
 
 ## What is Abyss?
 
